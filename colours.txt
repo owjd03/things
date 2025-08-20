@@ -1,0 +1,5 @@
+blue
+red
+green
+bad colour
+another bad colour
